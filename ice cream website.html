@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ice Cream Paradise</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #fff8f0;
+}
+
+header {
+    background: #ff6f91;
+    color: white;
+    padding: 15px;
+    text-align: center;
+}
+
+nav {
+    background: #ff9671;
+    padding: 10px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+.hero {
+    text-align: center;
+    padding: 50px;
+    background: url('https://images.unsplash.com/photo-1563805042-7684c019e1cb') no-repeat center/cover;
+    color: white;
+}
+
+.menu {
+    padding: 20px;
+    text-align: center;
+}
+
+.ice-cream {
+    display: inline-block;
+    background: white;
+    margin: 15px;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px #ccc;
+    width: 200px;
+}
+
+button {
+    background: #ff6f91;
+    color: white;
+    border: none;
+    padding: 10px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #ff3e6c;
+}
+
+footer {
+    background: #ff9671;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>🍦 Ice Cream Paradise</h1>
+    <p>Delicious scoops of happiness!</p>
+</header>
+
+<nav>
+    <a href="#">Home</a>
+    <a href="#">Menu</a>
+    <a href="#">Contact</a>
+</nav>
+
+<section class="hero">
+    <h2>Welcome to our Ice Cream World</h2>
+    <p>Fresh, creamy, and made with love ❤️</p>
+</section>
+
+<section class="menu">
+    <h2>Our Flavors</h2>
+
+    <div class="ice-cream">
+        <h3>Vanilla</h3>
+        <p>Classic creamy vanilla</p>
+        <button onclick="order('Vanilla')">Order</button>
+    </div>
+
+    <div class="ice-cream">
+        <h3>Chocolate</h3>
+        <p>Rich chocolate delight</p>
+        <button onclick="order('Chocolate')">Order</button>
+    </div>
+
+    <div class="ice-cream">
+        <h3>Strawberry</h3>
+        <p>Fresh fruity flavor</p>
+        <button onclick="order('Strawberry')">Order</button>
+    </div>
+
+</section>
+
+<footer>
+    <p>© 2026 Ice Cream Paradise</p>
+</footer>
+
+<script>
+function order(flavor) {
+    alert("You ordered " + flavor + " ice cream! 🍦");
+}
+</script>
+
+</body>
+</html>
